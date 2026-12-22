@@ -67,6 +67,19 @@ Dashboard pages created:
 2. Open the .pbix file in Power BI Desktop.
 3. Use Year, Season, State and Crop slicers to filter the dashboard.
 
+
+### Dashboard Screenshots
+
+![Introduction](Introduction.png)
+
+![Overview](Overview.png)
+
+![Season-wise Production by Year](Season-wise%20Production%20by%20Year.png)
+
+![Seasonal Analysis](Seasonal%20Analysis.png)
+
+![State Production](State%20Production.png)
+
 ## 10. Author
 Hariharan Gopal
 
